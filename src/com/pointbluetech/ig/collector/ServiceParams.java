@@ -19,7 +19,7 @@ public class ServiceParams {
     private static final String HOST_PARAM = "server";
     private static final String PORT_PARAM = "port";
     private static final String PAGE_SIZE_LIMIT = "page-size-limit";
-    private static final String SEARCH_CLASS = "dxml-search-class";
+    private static final String SEARCH_CLASS = "search-class";
     public static final String CERTIFICATE_PARAM = "security-certificate";
     public static final String CUSTOM_QUERY = "custom-query";
 
